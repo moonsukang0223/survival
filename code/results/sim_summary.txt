@@ -1,0 +1,54 @@
+Scenario 1 (tau0=0.2630) errors=0 {'C-EL': 0, 'HDI-PEL': 0} cens=0.313 J=0.203 delta=0.0769 nviol=221 nnz=4.8 bind={'C-EL': 38.95666666666666, 'HDI-PEL': 36.89333333333333}
+  DR-Lasso  R=300 bias -0.160 (0.007)  RMSE 0.204 (0.006)  CP 0.70 (0.027)  width 0.480  l1 0.000 maxw 1.00 minw 1.00 ess 1.000
+  C-EL      R=300 bias -0.020 (0.007)  RMSE 0.116 (0.005)  CP 0.94 (0.013)  width 0.431  l1 0.213 maxw 1.41 minw 0.05 ess 0.928
+  HDI-PEL   R=300 bias -0.044 (0.007)  RMSE 0.121 (0.005)  CP 0.95 (0.013)  width 0.430  l1 0.233 maxw 1.92 minw 0.29 ess 0.919
+   RMSE reduction C-EL: 42.9%
+   RMSE reduction HDI-PEL: 40.7%
+Scenario 2 (tau0=0.2630) errors=0 {'C-EL': 0, 'HDI-PEL': 0} cens=0.461 J=0.200 delta=0.0769 nviol=221 nnz=5.6 bind={'C-EL': 37.88666666666666, 'HDI-PEL': 34.72666666666667}
+  DR-Lasso  R=300 bias -0.138 (0.007)  RMSE 0.185 (0.007)  CP 0.77 (0.024)  width 0.471  l1 0.000 maxw 1.00 minw 1.00 ess 1.000
+  C-EL      R=300 bias +0.009 (0.006)  RMSE 0.111 (0.005)  CP 0.95 (0.012)  width 0.432  l1 0.201 maxw 1.34 minw 0.06 ess 0.936
+  HDI-PEL   R=300 bias -0.016 (0.006)  RMSE 0.110 (0.005)  CP 0.95 (0.013)  width 0.430  l1 0.218 maxw 1.72 minw 0.29 ess 0.930
+   RMSE reduction C-EL: 39.8%
+   RMSE reduction HDI-PEL: 40.4%
+Scenario 3 (tau0=0.2113) errors=0 {'C-EL': 0, 'HDI-PEL': 0} cens=0.311 J=0.239 delta=0.0769 nviol=224 nnz=8.2 bind={'C-EL': 39.95666666666666, 'HDI-PEL': 37.32}
+  DR-Lasso  R=300 bias -0.120 (0.006)  RMSE 0.162 (0.005)  CP 0.83 (0.022)  width 0.460  l1 0.000 maxw 1.00 minw 1.00 ess 1.000
+  C-EL      R=300 bias +0.076 (0.006)  RMSE 0.127 (0.005)  CP 0.92 (0.016)  width 0.429  l1 0.231 maxw 1.42 minw 0.02 ess 0.919
+  HDI-PEL   R=300 bias +0.044 (0.006)  RMSE 0.110 (0.005)  CP 0.96 (0.011)  width 0.430  l1 0.253 maxw 1.97 minw 0.27 ess 0.908
+   RMSE reduction C-EL: 21.4%
+   RMSE reduction HDI-PEL: 31.9%
+Scenario 4 (tau0=0.2630) errors=0 {'C-EL': 0, 'HDI-PEL': 0} cens=0.309 J=0.211 delta=0.0769 nviol=221 nnz=6.7 bind={'C-EL': 42.21333333333333, 'HDI-PEL': 38.53666666666667}
+  DR-Lasso  R=300 bias -0.119 (0.006)  RMSE 0.163 (0.006)  CP 0.85 (0.020)  width 0.456  l1 0.000 maxw 1.00 minw 1.00 ess 1.000
+  C-EL      R=300 bias +0.027 (0.006)  RMSE 0.112 (0.004)  CP 0.95 (0.012)  width 0.423  l1 0.223 maxw 1.39 minw 0.04 ess 0.926
+  HDI-PEL   R=300 bias +0.001 (0.006)  RMSE 0.106 (0.004)  CP 0.95 (0.012)  width 0.421  l1 0.241 maxw 1.85 minw 0.29 ess 0.918
+   RMSE reduction C-EL: 31.2%
+   RMSE reduction HDI-PEL: 34.8%
+Scenario 5 (tau0=0.1551) errors=0 {'C-EL': 0, 'HDI-PEL': 0} cens=0.309 J=0.255 delta=0.0769 nviol=220 nnz=7.3 bind={'C-EL': 45.03333333333333, 'HDI-PEL': 42.95666666666666}
+  DR-Lasso  R=300 bias -0.119 (0.007)  RMSE 0.167 (0.006)  CP 0.83 (0.022)  width 0.458  l1 0.000 maxw 1.00 minw 1.00 ess 1.000
+  C-EL      R=300 bias +0.082 (0.007)  RMSE 0.142 (0.006)  CP 0.87 (0.019)  width 0.438  l1 0.257 maxw 1.53 minw 0.02 ess 0.905
+  HDI-PEL   R=300 bias +0.046 (0.007)  RMSE 0.129 (0.006)  CP 0.91 (0.017)  width 0.441  l1 0.277 maxw 2.31 minw 0.27 ess 0.890
+   RMSE reduction C-EL: 15.1%
+   RMSE reduction HDI-PEL: 22.7%
+Tolerance A d=100 errors=0 cens=0.467
+  Unweighted R=500 bias -0.090 RMSE 0.156 CP 0.876 width 0.488 l1 0.000 maxw 1.00 
+  HDI 0.5    R=500 bias -0.024 RMSE 0.131 CP 0.930 width 0.475 l1 0.112 maxw 1.81 nonconv 0 nviol 27.2 slack 0.00
+  HDI 1.0    R=500 bias -0.081 RMSE 0.151 CP 0.888 width 0.487 l1 0.020 maxw 1.17 nonconv 0 nviol 2.8 slack 0.11
+   RMSE change HDI 0.5: -15.9%
+   RMSE change HDI 1.0: -3.2%
+Tolerance A d=400 errors=0 cens=0.467
+  Unweighted R=500 bias -0.118 RMSE 0.168 CP 0.832 width 0.476 l1 0.000 maxw 1.00 
+  HDI 0.5    R=500 bias -0.007 RMSE 0.115 CP 0.934 width 0.446 l1 0.182 maxw 1.75 nonconv 0 nviol 89.0 slack 0.00
+  HDI 1.0    R=500 bias -0.099 RMSE 0.156 CP 0.870 width 0.473 l1 0.031 maxw 1.23 nonconv 0 nviol 5.6 slack 0.01
+   RMSE change HDI 0.5: -31.1%
+   RMSE change HDI 1.0: -6.9%
+Tolerance B d=100 errors=0 cens=0.466
+  Unweighted R=500 bias -0.098 RMSE 0.181 CP 0.862 width 0.565 l1 0.000 maxw 1.00 
+  HDI 0.5    R=500 bias -0.051 RMSE 0.149 CP 0.924 width 0.532 l1 0.117 maxw 1.82 nonconv 0 nviol 27.1 slack 0.00
+  HDI 1.0    R=500 bias -0.087 RMSE 0.173 CP 0.878 width 0.564 l1 0.023 maxw 1.24 nonconv 0 nviol 2.7 slack 0.12
+   RMSE change HDI 0.5: -17.5%
+   RMSE change HDI 1.0: -4.2%
+Tolerance B d=400 errors=0 cens=0.467
+  Unweighted R=500 bias -0.155 RMSE 0.206 CP 0.754 width 0.517 l1 0.000 maxw 1.00 
+  HDI 0.5    R=500 bias -0.056 RMSE 0.138 CP 0.918 width 0.473 l1 0.183 maxw 1.82 nonconv 0 nviol 87.3 slack 0.00
+  HDI 1.0    R=500 bias -0.136 RMSE 0.191 CP 0.798 width 0.515 l1 0.033 maxw 1.26 nonconv 0 nviol 4.9 slack 0.02
+   RMSE change HDI 0.5: -33.0%
+   RMSE change HDI 1.0: -7.2%
